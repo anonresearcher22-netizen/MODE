@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Python virtual environments
+.venv/
+env/
+venv/
+.poetry/
+
+# Julia
+.julia/
+julia_env/Manifest.toml
+julia_env/Project.toml
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Environment files
+.env
+.envrc
+
+# macOS
+.DS_Store
+
+# Results, outputs
+results/
+figures/
+*.log
+*.out
+*.bak
+
+# Jupyter runtime
+~/.local/share/jupyter/
+
+#Github folders
+.github/
