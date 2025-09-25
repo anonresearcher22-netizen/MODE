@@ -29,7 +29,6 @@ julia_env/Project.toml
 
 # Results, outputs
 results/
-figures/
 *.log
 *.out
 *.bak
